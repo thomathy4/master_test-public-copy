@@ -1,1 +1,2 @@
-# master_test-public-copy
+# master_test
+Master test repository
